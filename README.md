@@ -1,6 +1,9 @@
 project name: rock_paper_scissors game
+
 Language: Python
+
 Description: A console-based python game.
+
 How to play:
 Enter your choice(rock,paper or scissors)
 if your choice and computers choice would be same, match tie
